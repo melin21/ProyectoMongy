@@ -1,0 +1,619 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* seccion de los archivos*/
+
+.seccion-archivo {
+    margin-top: 22px;
+}
+
+.seccion-archivo h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+    width: 85%;
+    max-width: 1250px;
+    margin: 0 auto 22px;   
+}
+
+.lista-actividades {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    width: 85%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.tarjeta-archivo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 24px;
+    background-color: #141925;
+    border: 1px solid #222A3D;
+    border-radius: 12px;
+}
+
+/* Contenedores de los iconos de cada actividad */
+.imagen-vocabulario,
+.imagen-expresiones,
+.imagen-gramatica,
+.imagen-quiz {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #0D121C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    overflow: hidden; 
+   
+}
+
+.tarjeta-archivo img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.informacion-actividad {
+    flex: 1; /* Toma el espacio central entre el icono y el botón */
+}
+
+.informacion-actividad h2 {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.informacion-actividad p {
+    margin: 0;
+    font-size: 15px;
+    color: #CBD5E1;
+}
+
+/* boton practicar */
+
+.accion-actividad button {
+    min-width: 140px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    background-color: #2E1819;
+    border: 1px solid #4A2426;
+    color: #FFFFFF;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.25s ease;
+}
+
+.accion-actividad button:hover {
+    background-color: #462325;
+}
+
+
+
+/* ventana emergente */
+
+/* Fondo que cubre toda la pantalla */
+
+.ventana-emergente {
+
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+.ventana-emergente.activa {
+    display: flex;
+}
+
+
+/* Recuadro principal */
+
+.contenido-ventana {
+
+    position: relative;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    background-color: #1C2230;
+    border: 1px solid #365aae;
+    border-radius: 16px;
+    color: #FFFFFF;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+    animation: aparecer 0.3s ease;
+}
+
+
+/* Título de la ventana */
+
+.contenido-ventana h2 {
+
+    color: #C58A2A;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+/* Texto de la ventana */
+
+.contenido-ventana p {
+    color: #D5D9E2;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Sección informativa */
+
+.contenido-informativo {
+
+    margin-top: 25px;
+    padding: 18px;
+    background-color: #365aae;
+    border-radius: 10px;
+}
+
+/* Subtítulo */
+
+.contenido-informativo h3 {
+    color: #FFCF75;
+
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+
+/* Botón para cerrar */
+
+.cerrar-ventana {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: #FFFFFF;
+    font-size: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+/* Efecto al pasar el cursor por cerrar */
+.cerrar-ventana:hover {
+    color: #FFCF75;
+}   
+
+/* Animación */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.90);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* ventana de vocabulario */
+/* Tamaño del recuadro principal */
+
+.contenido-ventana.ventana-vocabulario {
+    width: 100%;
+    max-width: 850px;
+    padding: 30px;
+}
+/* Encabezado */
+
+.encabezado-vocabulario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.encabezado-vocabulario h2 {
+    color: #FFCF75;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Botón de cerrar */
+
+.encabezado-vocabulario .cerrar-ventana {
+    top: -12px;
+    right: -10px;
+}
+
+/* Descripción */
+
+.descripcion-vocabulario {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+/* Organización de las tres tarjetas */
+
+.contenedor-vocabulario {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+
+}
+
+/*Tarjeta individual */
+
+.tarjeta-vocabulario {
+    background-color: #404e6c;
+    border: 1px solid #30394A;
+    border-radius: 14px;
+    padding: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efecto al pasar el cursor*/
+
+.tarjeta-vocabulario:hover {
+    transform: translateY(-4px);
+    border-color: #2a1e4f;
+}
+
+
+/* lass imágenes */
+
+.imagen-palabra {
+
+    width: 100%;
+    height: 155px;
+    background-color: #1C2230;
+    border: 1px dashed #465268;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Información debajo de imagen */
+
+.informacion-palabra {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+
+/* Nombres en inglés y español */
+
+.nombres-palabra h3 {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 5px;
+}
+
+.nombres-palabra p {
+    color: #B9C0CC;
+    font-size: 15px;
+    margin: 0;
+}
+
+
+/* Número de cada tarjeta */
+
+.numero-palabra {
+
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    border: 1px solid #30394A;
+    border-radius: 9px;
+    color: #FFCF75;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+
+/*ventanas de expresiones y gramatica */
+
+/* Contenedor principal */
+
+.contenido-ventana.ventana-categorias {
+    width: 100%;
+    max-width: 750px;
+    padding: 30px;
+}
+
+
+/* Encabezado */
+
+.encabezado-categorias { 
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+/*Títuloo */
+
+.encabezado-categorias h2 {
+    color: #FFCF75;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+/* Descripción */
+
+.descripcion-categorias {
+    text-align: center;
+    color: #B9C0CC;
+    margin-bottom: 25px;
+}
+
+/* Botón para cerrar */
+
+.encabezado-categorias .cerrar-ventana {
+    top: -12px;
+    right: -10px;
+}
+
+
+/* Contenedor delas cuatro categorías */
+
+.contenedor-categorias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+
+/* Tarjetass individual*/
+
+.tarjeta-categoria {
+    background-color:  #404e6c;
+    border: 1px solid #30394A; 
+    border-radius: 14px;
+    padding: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+
+/* Efecto del cursor */
+
+.tarjeta-categoria:hover {
+    transform: translateY(-4px);
+    border-color:  #2a1e4f;
+}
+
+/* imágenes espacio */
+
+.imagen-categoria {
+    width: 100%;
+    height: 135px;
+    background-color: #1C2230;
+    border: 1px dashed #465268;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/*Información de la categoría */
+
+.informacion-categoria {
+    margin-top: 14px;
+    text-align: center;
+}
+
+/* Nombre en inglés */
+
+.informacion-categoria h3 {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0 0 6px;
+}
+
+/* En español*/
+
+.informacion-categoria p {
+    color: #B9C0CC;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* ventana quiz */
+
+.contenido-ventana.ventana-quiz {
+    width: 100%;
+    max-width: 750px;
+    padding: 30px;
+}
+
+.contenedor-quiz {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.tarjeta-quiz {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background-color: #404e6c;
+    border: 1px solid #30394A;
+    border-radius: 14px;
+    padding: 14px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.tarjeta-quiz:hover {
+    transform: translateY(-3px);
+    border-color: #2a1e4f;
+}
+/*informacion */
+
+.informacion-quiz {
+    flex: 1;
+}
+
+.informacion-quiz h3 {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0 0 7px;
+}
+
+.informacion-quiz p {
+    color: #B9C0CC;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* diseño adaptable */
+
+@media (max-width: 768px) {
+
+    .seccion-archivo h1 {
+        width: 100%;
+        font-size: 23px;
+    }
+
+    .lista-actividades {
+        width: 100%;
+    }
+
+    .tarjeta-archivo {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .imagen-vocabulario,
+    .imagen-expresiones,
+    .imagen-gramatica,
+    .imagen-quiz {
+        width: 65px;
+        height: 65px;
+    }
+
+    .tarjeta-archivo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .informacion-actividad h2 {
+        font-size: 17px;
+    }
+
+    .informacion-actividad p {
+        font-size: 13px;
+    }
+
+    .boton-practicar {
+        min-width: auto;
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .contenido-ventana.ventana-vocabulario,
+    .contenido-ventana.ventana-categorias,
+    .contenido-ventana.ventana-quiz {
+        padding: 25px 18px;
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+
+    .contenedor-vocabulario,
+    .contenedor-categorias {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-palabra {
+        height: 180px;
+    }
+
+    .imagen-categoria {
+        height: 160px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .tarjeta-quiz {
+        flex-wrap: wrap;
+    }
+
+    .imagen-capitulo-quiz {
+        width: 100%;
+        height: 130px;
+    }
+
+    .informacion-quiz {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .tarjeta-archivo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .accion-actividad {
+        width: 100%;
+    }
+
+    .accion-actividad .boton-practicar {
+        width: 100%;
+    }
+
+}
+
+
+

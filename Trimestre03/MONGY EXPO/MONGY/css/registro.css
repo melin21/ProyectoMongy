@@ -1,0 +1,159 @@
+/* registro*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #080D1B;
+    background-image:url("../img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Georgia, serif;
+    color: #FFFFFF;
+}
+
+/* logo de mongy */
+
+.logo-registro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.logo-registro img {
+    width: 280px; 
+    max-width: 100%;
+    height: auto;
+}
+
+/* formulario de registro */
+
+.formulario-registro {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 370px; 
+    max-width: 100%;
+    padding: 20px 24px;
+    background-color: rgba(16, 19, 28, 0.94);
+    border: 1px solid #604B36;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+.formulario-registro h1 {
+    margin: 0 0 4px;
+    color: #F5E4C5;
+    font-size: 18px;
+    font-weight: normal;
+    text-align: center;
+}
+
+/* campos del formulario*/
+
+.campo-registro {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    background-color: #1C2230;
+    border: 1px solid #59452F;
+    border-radius: 7px;
+}
+
+.campo-registro span {
+    flex-shrink: 0;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.campo-registro input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #FFFFFF;
+    font-family: Georgia, serif;
+    font-size: 13px;
+}
+
+.campo-registro input::placeholder {
+    color: #C4C4C4;
+    opacity: 1;
+}
+
+/*el boton de registro */
+
+.formulario-registro button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 4px;
+    background-color: #592510;
+    border: 1px solid #71381E;
+    border-radius: 7px;
+    color: #E8C18A;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.formulario-registro button:hover {
+    background-color: #783B1F;
+    color: #FFFFFF;
+}
+
+/* inicio sesion */
+
+.inicio-sesion {
+    text-align: center;
+    margin-top: 4px;
+}
+
+.inicio-sesion p {
+    margin: 0;
+    color: #D0D0D0;
+    font-size: 12px;
+}
+
+.inicio-sesion a {
+    margin-left: 4px;
+    color: #E8C18A;
+    text-decoration: underline;
+}
+
+.inicio-sesion a:hover {
+    color: #FFFFFF;
+}
+
+/* diseño adaptable */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .logo-registro img {
+        width: 220px;
+    }
+
+    .formulario-registro {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+}

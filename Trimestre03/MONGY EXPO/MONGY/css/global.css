@@ -1,0 +1,218 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #0B1020;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* distribucion principal*/
+
+.layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* menu lateral */
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    flex-shrink: 0;
+    padding: 20px 16px;
+    background-color: #111722;
+    border-right: 1px solid #30394A;
+}
+
+/* logo */
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+    padding: 4px 0;
+}
+
+.logo img {
+    width: 185px;
+    max-width: 120%;
+    height: auto;
+}
+
+/* menu de navegacion */
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.menu-item {
+    display: block;
+    width: 100%;
+    padding: 14px 18px;
+    color: #D0D0D0;
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.menu-item:hover {
+    background-color: #1A2334;
+    color: #FFFFFF;
+}
+
+.menu-item.active {
+    background-color: rgba(87, 39, 25, 0.55);
+    color: #FFFFFF;
+    border: 1px solid #A94F2D;
+}
+
+.contenido-principal {
+    flex: 1;
+    min-width: 0;
+    padding: 25px 28px;
+}
+
+.barra-superior {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #30394A;
+}
+
+
+.estadisticas {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.racha,
+.experiencia {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.racha span,
+.experiencia span {
+    font-size: 18px;
+}
+
+.racha p,
+.experiencia p {
+    margin: 0;
+    font-size: 14px;
+}
+.racha span {
+    font-size: 18px;
+    color: #ff922ce3;   /* naranja fuego */
+}
+
+.experiencia span {
+    font-size: 18px;
+    color: #FFCF75;   /* dorado */
+}
+
+
+/* diseño adaptable */
+
+@media (max-width: 768px) {
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 15px;
+        border-right: none;
+        border-bottom: 1px solid #30394A;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .menu-item {
+        width: auto;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .contenido-principal {
+        padding: 20px 15px;
+    }
+
+    .estadisticas {
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .menu-item {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .estadisticas {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .barra-superior {
+        justify-content: center;
+    }
+
+}

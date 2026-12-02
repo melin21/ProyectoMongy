@@ -1,0 +1,404 @@
+/*seccion general del perfil*/
+/*RECORDEMOS: width significa ancho en este caso 
+width: 100% Ocupa todo el ancho disponible de su contenedor
+max-width significa el maximo de ancho en este caso 
+max-width: 1200px Pero no crecerá más de 1200 píxeles
+margin significa margen en este caso 
+margin: 0 auto	Margen superior e inferior 0, y centrado horizontal automático*/
+
+.seccion-perfil {
+   width: 100%;
+   max-width: 1200px;
+   margin: 0 auto;
+
+}
+
+.seccion-perfil > h1 {
+   margin: 0 0 22px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+/* targeta principal del perfil */
+
+.tarjeta-perfil {
+    display: flex; /*aunque el significado en español sea  display: flex; en css significa organizar elementos*/
+    align-items: center; /*significa alinear verticalmente En este caso, como están organizados horizontalmente, los centra verticalmente*/
+    gap: 30px; /*crea espacio entre los elementos que están dentro del contenedor*/
+
+    width: 100%; /* → ancho del contenedor.*/
+    padding: 30px; /*→ espacio entre el contenido y los bordes de la tarjeta. */
+    margin-bottom: 30px; /*espacio por debajo de la tarjeta. */
+
+    background-color: #1C2230;
+    border: 1px solid #30394A; /*se comopone por tres partes 1px → grosor. solid → línea continua. #30394A → color */
+    border-radius: 15px; /* Redondea las esquinas. */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25); /*- 0 → desplazamiento horizontal. - 5px → desplazamiento vertical. - 
+   15px → difuminado. - rgba(...) → color negro con transparencia. rgba(0, 0, 0, 0.25) significa negro con una transparencia del 25%.*/
+
+}
+
+/* avatar del estudiante*/
+
+.avatar-perfil img {
+
+    width: 120px;
+    height: 120px;
+    
+    object-fit: cover; /* Recorta la imagen para llenar el espacio sin deformarla. */
+    
+    border:  3px solid #C58A2A;
+    border-radius: 50%;
+}
+
+
+ /*Información del estudiante-perfil */
+
+ .informacion-perfil  {
+    display: flex;
+    flex-direction: column; /*Los elementos se organizan de arriba hacia abajo: */
+    gap: 8px;
+
+ }
+
+/*diseño de informacion del perfil*/
+
+ .informacion-perfil h2 {
+    margin: 0; /* elimina el margen. - Porque los títulos HTML tienen márgenes predeterminados del navegador y a veces queremos controlar nosotros mismos el espacio. */
+    color: #ffffff; /*cambia el color del texto. */
+    font-size: 26px; /*tamaño de letra*/
+
+ }
+
+ .informacion-perfil p {
+    margin: 0;
+    color: #D0D0D0;
+ }
+
+
+/*etiquetas del perfil*/
+
+.etiquetas-perfil {
+    display: flex; 
+    flex-wrap: wrap; /*Permite que los elementos bajen a otra línea si no caben. */
+    gap: 10px;
+    margin-top: 10px;
+
+}
+
+/*diseño de etiquetas */
+
+.etiquetas-perfil span {
+    padding: 7px 14px; /*Cuando usamos dos valores: El primero es vertical y el segundo horizontal: 7px arriba y abajo. 14px a izquierda y derecha. */
+    background-color:#30394A;
+    color: #FFCF75;
+    border-radius: 20px;
+    font-size: 13px;
+
+}
+
+
+
+/* nivel y experiencia */
+
+.progreso-perfil {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.progreso-perfil h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.progreso-perfil p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.barra-progreso {
+    width: 100%;
+    height: 12px;
+
+    overflow: hidden; /*oculta cualquier contenido que se salga de sus límites.*/
+
+    background-color: #30394A;
+    border-radius: 20px;
+}
+
+.progreso-actual {
+   width: 80%;
+   height: 100%;
+
+   background-color:#C58A2A;
+   border-radius: 20px;
+}
+
+/*Fin tarjeta del estudiante*/
+
+
+/* seccion de estadisticas */
+/* Esta sección agrupa varias tarjetas.*/
+.seccion-estadisticas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    margin-bottom: 30px; /*espacio debajo de la sección.*/
+
+}
+
+/* tarjetas de estadistica  */
+.tarjeta-estadistica {
+   display: flex;
+   align-items: center;
+   gap: 15px;
+
+   flex: 1 1 200px; /*Es una propiedad abreviada de Flexbox. flex: grow shrink basis; 1	Puede crecer si sobra espacio. 1	Puede encogerse si falta espacio. 200px	Su tamaño base será 200px. */
+   padding: 22px;
+
+   background-color: #1C2230;
+   border: 1px solid #30394A;
+   border-radius: 12px;
+
+   transition: transform 0.3s ease; /*Esto hace que el cambio de una propiedad sea gradual. */
+   /*transform → propiedad que tendrá transición. 0.3s → duración de 0.3 segundos. 0.3s → duración de 0.3 segundos.*/
+
+}
+
+.tarjeta-estadistica:hover {
+   transform: translateY(-5px);
+/*hover es una pseudoclase.*/
+/*transform: translateY(-5px) mueve la tarjeta 5 píxeles hacia arriba.*/
+/*Esto funciona junto con el transition anterior. Cuando el cursor entra: - la tarjeta sube.
+Cuando el cursor sale: la tarjeta vuelve a su posición. Si eliminas la transición, el movimiento se produce de manera instantánea.*/
+
+}
+
+.tarjeta-estadistica > span {
+    font-size: 27px;
+    color: #C58A2A;
+}
+.dato-estadistica {
+    color: #C58A2A;
+    font-size: 25px;
+    font-weight: bold; /*texto en negrita.*/
+
+}
+
+.dato-estadistica h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.dato-estadistica p {
+    margin: 3px 0 0;
+    color: #D0D0D0;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+
+/*contenedor inferior organiza logros y ajustes*/
+
+
+.contenedor-inferior {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+    margin-top: 20px;
+}
+
+
+/* seccion de logros */
+
+.seccion-logros {
+    flex: 1;
+    min-width: 0;
+
+    padding: 20px;
+
+    background-color: #1C2230;
+    border-radius: 15px;
+}
+
+.seccion-logros h2,
+.seccion-ajustes h2 {
+    color: #FFFFFF;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+
+/* lista de logros */
+
+.lista-logros {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+
+/* tarjetas de logros */
+
+.tarjeta-logro {
+    min-width: 0;
+    padding: 15px 8px;
+
+    text-align: center;
+
+    background-color: #252D3D;
+    border: 1px solid #30394A;
+    border-radius: 12px;
+}
+
+.icono-logro span {
+    font-size: 27px;
+    color: #FFCF75;
+}
+
+.tarjeta-logro h3 {
+    margin: 10px 0;
+    font-size: 13px;
+    color: #FFFFFF;
+}
+
+.tarjeta-logro p {
+    margin: 0;
+    color: #FFCF75;
+    font-size: 10px;
+}
+
+
+/* seccion de ajustes */
+
+.seccion-ajustes {
+    flex: 1;
+    min-width: 0;
+
+    padding: 20px;
+
+    background-color: #1C2230;
+    border-radius: 15px;
+}
+
+.opcion-ajuste {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #30394A;
+}
+
+.opcion-ajuste label {
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+.informacion-ajuste p {
+    margin: 4px 0 0;
+    color: #B7B7C0;
+    font-size: 11px;
+}
+.form-check-input:checked {
+    background-color: #C58A2A;
+    border-color: #C58A2A;
+}
+
+.opcion-ajuste input {
+    accent-color: #C58A2A;
+    cursor: pointer;
+}
+
+.opcion-ajuste > span {
+    color: #C58A2A;
+    font-size: 22px;
+}
+
+
+/* cerrar sesion */
+
+.cerrar-sesion {
+    margin-top: 15px;
+}
+
+.cerrar-sesion button {
+    padding: 9px 15px;
+
+    background-color: #602B19;
+    color: #FFFFFF;
+
+    border: 1px solid #8A452C;
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+
+.cerrar-sesion button:hover {
+    background-color: #804027;
+}
+
+
+/* diseño adaptable */
+
+@media (max-width: 768px) {
+
+    .seccion-perfil {
+        width: 100%;
+    }
+
+    .tarjeta-perfil {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .progreso-perfil {
+        width: 100%;
+    }
+
+    .etiquetas-perfil {
+        justify-content: center;
+    }
+
+    .contenedor-inferior {
+        flex-direction: column;
+    }
+
+    .seccion-logros,
+    .seccion-ajustes {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .seccion-perfil > h1 {
+        font-size: 23px;
+    }
+
+    .lista-logros {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tarjeta-estadistica {
+        flex: 1 1 100%;
+    }
+
+    .tarjeta-estadistica > span {
+        font-size: 22px;
+    }
+
+}
+
+
+
+

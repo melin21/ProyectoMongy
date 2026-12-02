@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mongy - Historia</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/historia_mapa.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- BARRA LATERAL -->
+        <aside class="sidebar">
+
+            <!-- Logo -->
+            <div class="logo">
+                <img src="img/logo.png" alt="Logo de Mongy">
+            </div>
+
+            <!-- Menú de navegación -->
+            <nav class="menu">
+
+                <a href="historia_mapa.html" class="menu-item active">Historia</a>
+
+                <a href="archivo_actividades.html" class="menu-item">Archivo</a>
+
+                <a href="perfil.html" class="menu-item">Perfil</a>
+
+            </nav>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="contenido-principal">
+
+            <!-- Barra superior -->
+            <header class="barra-superior">
+
+                <div class="estadisticas">
+
+                    <!-- Racha -->
+                    <div class="racha">
+                        <span><i class="bi bi-fire"></i></span>
+                        <p>6 días</p>
+                    </div>
+
+                    <!-- Experiencia -->
+                    <div class="experiencia">
+                        <span><i class="bi bi-stars"></i>   </span>
+                        <p>1.200 XP</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- SECCIÓN HISTORIA -->
+            <section class="seccion-historia">
+
+                <h1>Historia</h1>
+
+                <!-- Mapa del mundo -->
+              <div class="contenedor-mapa">
+    <div class="mapa-interactivo">
+        <img src="img/mapa.jpg" alt="Mapa del Pueblo Sombrío">
+
+        <!-- Botón sobre el cartel "ESTACIÓN DE TREN" -->
+        <button type="button" class="boton-estacion" id="botonEstacion"
+                aria-label="Ver el video de la estación de tren"></button>
+
+        <!-- Video: oculto hasta que se pulsa el botón -->
+        <div class="caja-video d-none" id="cajaVideo">
+            <button type="button" class="cerrar-video" id="cerrarVideo" aria-label="Cerrar video">
+                <i class="bi bi-x-lg"></i>
+            </button>
+            <video id="videoMongy" controls src="video/mongy.mp4"></video>
+        </div>
+    </div>
+</div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    
+    <!-- JavaScript -->
+    <script src="js/historia_mapa.js"></script>
+    
+
+</body>
+</html>

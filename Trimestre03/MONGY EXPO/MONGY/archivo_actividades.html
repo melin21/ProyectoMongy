@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archivo</title>
+     <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/archivo_actividades.css">
+</head>
+
+<body>
+
+         <div class="layout">
+
+        <!-- Barra lateral -->
+        <aside class="sidebar">
+                <!-- Logo -->
+            <div class="logo">
+            <img src="img/logo.png" alt="Logo de Mongy">
+            </div>
+
+        <!-- Menú de navegación -->
+        <nav class="menu">
+
+            <a href="historia_mapa.html" class="menu-item">Historia</a>
+
+            <a href="archivo_actividades.html" class="menu-item active">Archivo</a>
+
+            <a href="perfil.html" class="menu-item">Perfil</a>
+
+        </nav>
+
+        </aside>
+
+    <!-- Contenido principal -->
+    <main class="contenido-principal">
+                <!-- Barra superior -->
+        <header class="barra-superior">
+
+                <div class="estadisticas">
+
+                <!-- Racha de días -->
+                <div class="racha">
+                <span><i class="bi bi-fire"></i></span>
+                <p>6 días</p>
+                </div>
+
+                <!-- Experiencia -->
+                <div class="experiencia">
+                <span><i class="bi bi-stars"></i>   </span>
+                <p>1.200 XP</p>
+                </div>
+                </div>
+
+        </header>
+
+            <section class="seccion-archivo">
+
+            <h1>Archivo</h1>
+
+                <!-- Lista de actividades -->
+                <div class="lista-actividades">
+
+                        <!-- Tarjeta de vocabulario -->
+                        <article class="tarjeta-archivo">
+
+                        <div class="imagen-vocabulario">
+                            <img src="img/vocabulario.png" alt="Icono de vocabulario">
+                        </div>
+
+                        <!-- Información tarjeta -->
+                        <div class="informacion-actividad">
+                            <h2>Vocabulario</h2>
+                            <p>Repasa las palabras que has recogido en tus misiones</p>
+                        </div>
+                        <!-- Botón -->
+                        <div class="accion-actividad">
+                           <button type="button" class="boton-practicar" data-modal="modal-vocabulario">Practicar</button>
+                        </div>
+
+                        </article> <!-- Fin tarjeta -->
+
+
+                        
+                        <!-- Tarjeta de expresiones -->
+                        <article class="tarjeta-archivo">
+
+                            <div class="imagen-expresiones">
+                                <img src="img/expresiones.png" alt="Icono de expresiones">
+                            </div>
+
+                            <div class="informacion-actividad">
+                                <h2>Expresiones</h2>
+                                <p>Practica las frases que has descubierto</p>
+                            </div>
+
+                            <div class="accion-actividad">
+                                <button type="button" class="boton-practicar" data-modal="modal-expresiones">Practicar</button>
+
+                            </div>  
+
+                        </article> <!-- Fin tarjeta -->
+
+                        
+
+                        <!-- Tarjeta de gramática -->
+                        <article class="tarjeta-archivo">
+
+                            <div class="imagen-gramatica">
+                                <img src="img/gramatica.png" alt="Icono de gramática">
+                            </div>
+
+                            <div class="informacion-actividad">
+                                <h2>Gramática</h2>
+                                <p>Repasa las reglas gramaticales que has aprendido</p>
+                            </div>
+
+                            <div class="accion-actividad">
+                                    <button type="button" class="boton-practicar" data-modal="modal-gramatica">Practicar</button>
+                            </div>
+
+                        </article> <!-- Fin tarjeta -->
+
+
+                        
+                        <!-- Tarjeta de quiz -->
+                        <article class="tarjeta-archivo">
+
+                        <div class="imagen-quiz">
+                            <img src="img/quiz.png" alt="Icono de quiz">
+                        </div>
+
+                        <div class="informacion-actividad">
+                            <h2>Quiz</h2>
+                            <p>Pon a prueba todo lo que has reunido</p>
+                        </div>
+
+                        <div class="accion-actividad">
+                          <button type="button" class="boton-practicar" data-modal="modal-quiz">Practicar</button>
+                        </div>
+                        </article> <!-- Fin tarjeta -->
+
+
+                </div> <!-- Fin lista de agrupacion de actividades -->
+            </section>
+
+            
+<!-- ventana emergente vocabulario -->
+                <div id="modal-vocabulario" class="ventana-emergente">
+
+                <div class="contenido-ventana ventana-vocabulario">
+
+        <!-- Encabezado -->
+              <div class="encabezado-vocabulario">
+
+            <h2>Vocabulario</h2>
+
+            <button type="button" class="cerrar-ventana">&times;</button>
+
+            </div>
+
+        <p class="descripcion-vocabulario">
+            Descubre y repasa las palabras que has recogido
+            durante tus misiones.
+        </p>
+
+
+        <!-- Contenedor de las tarjetas -->
+        <div class="contenedor-vocabulario">
+
+            <!-- maletin tarjeta -->
+            <article class="tarjeta-vocabulario" data-audio="audios_vocabulario/briefcase.mp3">
+
+                <!-- Espacio para la imagen -->
+                <div class="imagen-palabra">
+                    <img src="img/vocabulario.png" alt="Icono de prueba">
+                </div>
+
+                <!-- Nombre de la palabra -->
+                <div class="informacion-palabra">
+
+                    <div class="nombres-palabra">
+                        <h3>Briefcase</h3>
+                        <p>Maletín</p>
+                    </div>
+
+                    <span class="numero-palabra">1</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- tarjeta relog-->
+            <article class="tarjeta-vocabulario" data-audio="audios_vocabulario/clock.mp3">
+
+                <!-- Espacio para la imagen -->
+                <div class="imagen-palabra">
+                    <img src="img/vocabulario.png" alt="Icono de prueba">
+                </div>
+
+                <!-- Nombre de la palabra -->
+                <div class="informacion-palabra">
+
+                    <div class="nombres-palabra">
+                        <h3>Clock</h3>
+                        <p>Reloj</p>
+                    </div>
+
+                    <span class="numero-palabra">2</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- tarjeta tren -->
+            <article class="tarjeta-vocabulario" data-audio="audios_vocabulario/train.mp3">
+
+                <!-- Espacio para la imagen -->
+                <div class="imagen-palabra">
+                    <img src="img/vocabulario.png" alt="Icono de prueba">
+                </div>
+
+                <!-- Nombre de la palabra -->
+                <div class="informacion-palabra">
+
+                    <div class="nombres-palabra">
+                        <h3>Train</h3>
+                        <p>Tren</p>
+                    </div>
+
+                    <span class="numero-palabra">3</span>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<!--venta emergente expresiones -->
+                <div id="modal-expresiones" class="ventana-emergente">
+
+            <div class="contenido-ventana ventana-categorias">
+
+        <!-- Encabezado -->
+        <div class="encabezado-categorias">
+
+            <h2>Expresiones</h2>
+
+           <button type="button" class="cerrar-ventana">&times;</button>
+
+        </div>
+
+        <p class="descripcion-categorias">
+            Explora las expresiones que has descubierto durante tus misiones.
+        </p>
+
+
+        <!-- Contenedor de categorías -->
+        <div class="contenedor-categorias">
+
+            <!-- categoria one Phrasal Verbs-->
+            <article class="tarjeta-categoria">
+
+                <div class="imagen-categoria">
+                    <img src="img/expresiones.png" alt="Icono de prueba">
+                </div>
+
+                <div class="informacion-categoria">
+
+                    <h3>Phrasal Verbs</h3>
+
+                    <p>Verbos frasales</p>
+
+                </div>
+
+            </article>
+
+
+            <!--categoriaa 2 Daily Expressions-->
+            <article class="tarjeta-categoria">
+
+                <div class="imagen-categoria">
+                    <img src="img/expresiones.png" alt="Icono de prueba">
+                </div>
+
+                <div class="informacion-categoria">
+
+                    <h3>Daily Expressions</h3>
+
+                    <p>Expresiones cotidianas</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- categoria 3 Greetings -->
+            <article class="tarjeta-categoria">
+
+                <div class="imagen-categoria">
+                     <img src="img/expresiones.png" alt="Icono de prueba">
+                </div>
+
+                <div class="informacion-categoria">
+
+                    <h3>Greetings</h3>
+
+                    <p>Saludos</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- categoria 4 Common Expressions-->
+            <article class="tarjeta-categoria">
+
+                <div class="imagen-categoria">
+                    <img src="img/expresiones.png" alt="Icono de prueba">
+                </div>
+
+                <div class="informacion-categoria">
+
+                    <h3>Common Expressions</h3>
+
+                    <p>Expresiones comunes</p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<!-- ventana emergente gramatica -->
+                <div id="modal-gramatica" class="ventana-emergente">
+
+        <div class="contenido-ventana ventana-categorias">
+
+        <!-- Encabezado -->
+        <div class="encabezado-categorias">
+
+            <h2>Gramática</h2>
+
+            <button type="button" class="cerrar-ventana">&times;</button>
+
+        </div>
+
+        <p class="descripcion-categorias">
+            Repasa las estructuras gramaticales que has aprendido.
+        </p>
+
+
+        <!-- Contenedor de categorías -->
+        <div class="contenedor-categorias">
+
+            <!--categoria 1 Present Simple -->
+            <article class="tarjeta-categoria">
+
+                <div class="imagen-categoria">
+                     <img src="img/gramatica.png" alt="Icono de prueba">
+                </div>
+
+                <div class="informacion-categoria">
+
+                    <h3>Present Simple</h3>
+
+                    <p>Presente simple</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- categoria 2Past Simple -->
+            <article class="tarjeta-categoria">
+
+                <div class="imagen-categoria">
+                    <img src="img/gramatica.png" alt="Icono de prueba">
+                </div>
+
+                <div class="informacion-categoria">
+
+                    <h3>Past Simple</h3>
+
+                    <p>Pasado simple</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- categoria 3 Present Continuous-->
+            <article class="tarjeta-categoria">
+
+                <div class="imagen-categoria">
+                    <img src="img/gramatica.png" alt="Icono de prueba">
+                </div>
+
+                <div class="informacion-categoria">
+
+                    <h3>Present Continuous</h3>
+
+                    <p>Presente continuo</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- categoria 4-->
+            <article class="tarjeta-categoria">
+
+                <div class="imagen-categoria">
+                    <img src="img/gramatica.png" alt="Icono de prueba">
+                </div>
+
+                <div class="informacion-categoria">
+
+                    <h3>There is / There are</h3>
+
+                    <p>Hay</p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ventana emergente quiz -->
+
+                <div id="modal-quiz" class="ventana-emergente">
+           <div class="contenido-ventana ventana-quiz">
+
+        <div class="encabezado-categorias">
+            <h2>Quiz</h2>
+           <button type="button" class="cerrar-ventana">&times;</button>
+        </div>
+
+        <p class="descripcion-categorias">
+            Pon a prueba lo que has aprendido en cada capítulo.
+        </p>
+
+        <div class="contenedor-quiz">
+
+            <article class="tarjeta-quiz">
+
+                <div class="informacion-quiz">
+                    <h3>Quiz - Chapter 1</h3>
+                    <p>Quiz del primer capítulo</p>
+                </div>
+
+                <button type="button" class="boton-practicar">
+                    Practicar
+                </button>
+            </article>
+
+            <article class="tarjeta-quiz">
+
+                <div class="informacion-quiz">
+                    <h3>Quiz - Chapter 2</h3>
+                    <p>Quiz del segundo capítulo</p>
+                </div>
+
+                <button type="button" class="boton-practicar">
+                    Practicar
+                </button>
+            </article>
+
+            <article class="tarjeta-quiz">
+
+                <div class="informacion-quiz">
+                    <h3>Quiz - Chapter 3</h3>
+                    <p>Quiz del tercer capítulo</p>
+                </div>
+
+                <button type="button" class="boton-practicar">
+                    Practicar
+                </button>
+            </article>
+
+        </div>
+    </div>
+</div>
+
+     
+<!-- coneccion con Java Script -->
+    <script src="js/archivo_actividades.js"></script>
+    
+</body>
+
+</html>

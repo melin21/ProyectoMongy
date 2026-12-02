@@ -1,0 +1,182 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    background-color: #080D1B;
+    background-image: url("../img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Georgia, serif;
+    color: #FFFFFF;
+}
+
+/* pantalla principal*/
+
+.pantalla-login {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centra el bloque verticalmente en la pantalla */
+    align-items: center; /* Centra el bloque horizontalmente */
+    min-height: calc(100vh - 40px); /* Resta el padding superior e inferior del body */
+}
+
+/*logo de mongy */
+
+.logo-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.logo-login img {
+    width: 290px; 
+    max-width: 100%;
+    height: auto;
+}
+
+/* formulario de inicio de sesion*/
+
+.formulario-login {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 370px; 
+    max-width: 100%;
+    padding: 22px 24px;
+    background-color: rgba(16, 19, 28, 0.94); 
+    border: 1px solid #604B36;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55); /* Sombra alrededor de la tarjeta */
+}
+
+.formulario-login h1 {
+    margin: 0 0 6px;
+    color: #F5E4C5;
+    font-size: 18px;
+    font-weight: normal;
+    text-align: center;
+}
+
+/* campos del formulario */
+
+.campo-login {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 42px; 
+    padding: 0 12px;
+    background-color: #1C2230;
+    border: 1px solid #59452F;
+    border-radius: 7px;
+}
+
+.campo-login span {
+    flex-shrink: 0; /* Evita que el icono se aplaste si el texto es largo */
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.campo-login input {
+    flex: 1; /* Ocupa el espacio restante entre los iconos */
+    min-width: 0;
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none; /* Quita el contorno por defecto al escribir */
+    color: #FFFFFF;
+    font-family: Georgia, serif;
+    font-size: 13px;
+}
+
+.campo-login input::placeholder {
+    color: #C4C4C4;
+    opacity: 1;
+}
+
+/* recuperar contraseña */
+
+.recuperar-password {
+    text-align: left;
+}
+
+.recuperar-password a {
+    color: #D0D0D0;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.recuperar-password a:hover {
+    color: #E8C18A;
+    text-decoration: underline;
+}
+
+/* boton de inicio de sesion */
+
+.formulario-login button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 4px;
+    background-color: #592510;
+    border: 1px solid #71381E;
+    border-radius: 7px;
+    color: #E8C18A;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.formulario-login button:hover {
+    background-color: #783B1F;
+    color: #FFFFFF;
+}
+
+/* registro */
+
+.registro-login {
+    text-align: center;
+    margin-top: 4px;
+}
+
+.registro-login p {
+    margin: 0;
+    color: #D0D0D0;
+    font-size: 12px;
+}
+
+.registro-login a {
+    margin-left: 4px;
+    color: #E8C18A;
+    text-decoration: underline;
+}
+
+.registro-login a:hover {
+    color: #FFFFFF;
+}
+
+/* diseño adaptable */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .logo-login img {
+        width: 220px;
+    }
+
+    .formulario-login {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+}

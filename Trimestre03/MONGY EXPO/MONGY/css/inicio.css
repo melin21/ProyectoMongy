@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box; /* Incluye relleno y borde dentro del tamaño total */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #080D1B;
+    background-image: url("../img/fondo.jpg"); /* Imagen de fondo de la estación */
+    background-size: cover; /* Cubre toda la pantalla */
+    background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat; /* Evita que la imagen se repita */
+    font-family: Georgia, serif;
+}
+
+/* pantalla principal */
+
+.pantalla-inicio {
+    position: relative; /* Referencia para posicionar el logo y los botones */
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* logo de mongy */
+
+.logo-inicio {
+    position: absolute;
+    top: 12%;
+    right: 11%;
+    width: 38%;
+    display: flex; /* Centra el logo dentro de su caja */
+    justify-content: center;
+}
+
+.logo-inicio img {
+    width: 500px;
+    max-width: 100%; /* Evita que se salga de su contenedor */
+    height: auto;
+}
+
+/* botones de inicio */
+
+.opciones-inicio {
+    position: absolute;
+    top: 47%;
+    right: 11%;
+    width: 38%;
+    display: flex;
+    flex-direction: column; /* Pone un botón debajo del otro */
+    align-items: center;
+    gap: 22px; /* Espacio entre los dos botones */
+}
+
+.boton-inicio {
+    width: 82%;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease; /* Cambio suave de color al pasar el cursor */
+}
+
+/* Botón Empieza Ahora */
+.boton-principal {
+    background-color: #51451F;
+    border: 2px solid #A88635;
+    color: #E8C17A;
+}
+
+.boton-principal:hover {
+    background-color: #6B5B28;
+    color: #FFFFFF;
+}
+
+/* Botón Ya Tengo Cuenta */
+.boton-secundario {
+    background-color: #D0A04F;
+    border: 2px solid #F0C778;
+    color: #17110A;
+}
+
+.boton-secundario:hover {
+    background-color: #E3B462;
+}
+
+
+/* diseño adaptable */
+
+@media (max-width: 768px) {
+
+    .pantalla-inicio {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 30px 15px;
+        gap: 35px;
+    }
+
+    .logo-inicio {
+        position: static;
+        width: 100%;
+    }
+
+    .logo-inicio img {
+        width: 350px;
+    }
+
+    .opciones-inicio {
+        position: static;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .boton-inicio {
+        width: 90%;
+    }
+
+}

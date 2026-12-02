@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mongy - Iniciar sesión</title>
+     <!--  Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/login.css">
+    
+</head>
+
+<body>
+    <main class="pantalla-login">
+        <!-- LOGO -->
+        <div class="logo-login">
+            <img src="img/logo.png" alt="Logo de Mongy">
+        </div>
+
+        <!-- FORMULARIO -->
+        <form class="formulario-login" id="formLogin">
+            <h1>INICIAR SESIÓN</h1>
+       
+        
+        <div class="campo-login">
+            <span><i class="bi bi-envelope-fill"></i></span>
+            <input type="email" id="correo" name="correo" placeholder="Correo electrónico" required>
+        </div>
+
+        <div class="campo-login">
+            <span><i class="bi bi-lock-fill"></i></span>
+             <input type="password" id="clave" name="clave" placeholder="Contraseña" required>
+            <span><i class="bi bi-eye" id="verClave"></i></span>
+        </div>
+
+        <!-- RECUPERAR CONTRASEÑA -->
+        <div class="recuperar-password">
+            <a href="#">¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <!-- BOTÓN DE ACCESO -->
+             <div id="mensaje" class="alert alert-danger d-none" role="alert"></div>
+        <button type="submit">INICIAR SESIÓN</button>
+      
+
+        <!-- REGISTRO -->
+        <div class="registro-login">
+            <p>¿No tienes cuenta?<a href="registro.html">Regístrate aquí</a></p>
+        </div>
+         </form>
+
+    </main>
+   
+<!-- coneccion con Java Script -->
+    <script src="js/login.js"></script>
+</body>
+
+</html>
